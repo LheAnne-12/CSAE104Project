@@ -1,55 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="ÜTF-8" />
-        <meta name="viewport"
-            content="width=device-width,initial-scale=1" />
-            <link rel="stylesheet" href="style.css" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Notices</title>
+  <link rel="stylesheet" href="li.css">
+</head>
+<body>
+  <header>
+    <h2 class="card">
+      <img src="bail.avif" alt="Bail National High School logo" class="logo">
+      <strong>Bail National High School</strong>
+    </h2>
+  </header>
 
-           
+  <div class="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#">Register</a>
+  </div>
 
-            <div class="bg1">
-                <header class="card"><strong>Don Mariano Marcos Memorial State University</strong></h1>
-                </header>
-            </div>
-            <body>
-                <main class="Note">
-                <p id="älert"> <strong>Welcome</strong></p>
-                </main>
-            </body>
+  <main>
+    <section id="notices">
+      <h2>Campus Notices</h2>
 
-            <div class="menu"><a href="#">Links</a>
-                    <br><a href="#">Home</a>
-                    <br><a href="#">About</a>
-                    <br><a href="#">Contacts</a></div>
-            <ol>
-                <li>Sir Charlie</li>
-                <li>Sir Fernan</li>
-                <li>Maám Jheck</li>
-                <li>Maám Macon</li>
-            </ol>
+      <article class="notice">
+        <h2>Report Card Distribution</h2>
+        <p class="meta">
+          <time datetime="2026-12-14">14 December 2026</time> · <span class="tag academic">Academic</span>
+        </p>
+        <p>Parents and guardians are asked to claim first-quarter report cards in the homeroom on December 14. Please bring a valid ID.</p>
+      </article>
 
-            <ul>
-                <li>Sir Charlie</li>
-                <li>Sir Fernan</li>
-                <li>Maám Jheck</li>
-                <li>Maám Macon</li>
-            </ul>
+      <article class="notice">
+        <h2>YES-O Tree Planting and Clean-Up Drive</h2>
+        <p class="meta">
+          <time datetime="2026-12-10">10 December 2026</time> · <span class="tag events">Events</span>
+        </p>
+        <p>YES-O is holding a tree planting drive. Wear your PE uniform and register with your homeroom adviser by December 8.</p>
+      </article>
 
-            <img src="picture.png"style=width:200px; height:200px;>
+      <article class="notice">
+        <h2>Class Suspension Notice</h2>
+        <p class="meta">
+          <time datetime="2026-12-20">20 December 2026</time> · <span class="tag administrative">Administrative</span>
+        </p>
+        <p>Classes are suspended on December 20 due to a faculty meeting. Regular classes resume the next school day.</p>
+      </article>
+    </section>
 
-            <form action="/api/notices" method="post">
-                <label for="title">Title: </label>
-                <input id="title" name="title"
-                    type="text"required />
+    <section id="deadlines">
+      <h2>Categories</h2>
+      <ul>
+        <li>Academic</li>
+        <li>Events</li>
+        <li>Administrative</li>
+      </ul>
 
-                <label for="msg">Message: </label>
-                <input id="title" name="title"
-                    type="text"required />
+      <h2>Upcoming deadlines</h2>
+      <table>
+        <caption><strong>Deadlines this month</strong></caption>
+        <thead>
+          <tr><th scope="col">Activity</th><th scope="col">Date</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>YES-O tree planting registration</td><td>8 December</td></tr>
+          <tr><td>YES-O tree planting drive</td><td>10 December</td></tr>
+          <tr><td>Report card claiming</td><td>14 December</td></tr>
+          <tr><td>Class suspension (faculty meeting)</td><td>20 December</td></tr>
+        </tbody>
+      </table>
+    </section>
 
-                <button class="btn" type="submit">Submit</button>
-            </form>
+    <section id="submit">
+      <h2>Post a notice</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="title"><strong>Title</strong></label><br>
+          <input type="text" id="title" name="title" required maxlength="100">
+        </p>
+        <p>
+          <label for="category"><strong>Category</strong></label><br>
+          <select id="category" name="category">
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </p>
+        <p>
+          <label for="date"><strong>Date</strong></label><br>
+          <input type="date" id="date" name="date">
+        </p>
+        <p>
+          <label for="message"><strong>Message</strong></label><br>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+        <p>
+          <label for="email"><strong>Your email</strong></label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <button type="submit"><strong>Post notice</strong></button>
+      </form>
+    </section>
+  </main>
 
-    </head>
+  <footer>
+    <p>Bail National High School<br>"Your door to a successful future."</p>
+  </footer>
+</body>
 </html>
-
