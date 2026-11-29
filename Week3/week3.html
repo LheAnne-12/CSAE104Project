@@ -1,54 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Login | DMMMSU</title>
+  <title>Campus Notices</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
+  <header>
+    <h2 class="card">
+      <img src="bail.avif" alt="Bail National High School logo" class="logo">
+      <strong>Bail National High School</strong>
+    </h2>
+  </header>
 
-    <div class="header">
-      <img src="picture.png" alt="DMMMSU Logo" class="logo">
-      <h2>Don Mariano Marcos Memorial State University</h2>
-    </div>
-
-    <div class="menu">
-      <a href="#">Home</a>
-      <a href="#">About</a>
-      <a href="#">Contact</a>
-      <a href="#">Register</a>
-    </div>
-
-    <div class="content">
-      <form action="#" method="post">
-        <h3>Login Form</h3>
-
-        <div class="form-group">
-          <label for="username">Username:</label>
-          <input id="username" name="username" type="text" required>
-        </div>
-
-        <div class="form-group">
-          <label for="password">Password:</label>
-          <input id="password" name="password" type="password" required>
-        </div>
-
-        <div class="btn-group">
-          <button type="submit" class="btn">Login</button>
-        </div>
-      </form>
-    </div>
-
-    <div class="content1">
-      <img src="campus.jpg" alt="DMMMSU campus sign">
-    </div>
-
-    <div class="footer">
-      <p>2024 Don Mariano Marcos Memorial State University. All rights reserved.</p>
-    </div>
-
+  <div class="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#">Register</a>
   </div>
+
+  <main>
+    <section id="notices">
+      <h2>Campus Notices</h2>
+
+      <article class="notice">
+        <h2>Report Card Distribution</h2>
+        <p class="meta">
+          <time datetime="2026-12-14">14 December 2026</time> · <span class="tag academic">Academic</span>
+        </p>
+        <p>Parents and guardians are asked to claim first-quarter report cards in the homeroom on December 14. Please bring a valid ID.</p>
+      </article>
+
+      <article class="notice">
+        <h2>YES-O Tree Planting and Clean-Up Drive</h2>
+        <p class="meta">
+          <time datetime="2026-12-10">10 December 2026</time> · <span class="tag events">Events</span>
+        </p>
+        <p>YES-O is holding a tree planting drive. Wear your PE uniform and register with your homeroom adviser by December 8.</p>
+      </article>
+
+      <article class="notice">
+        <h2>Class Suspension Notice</h2>
+        <p class="meta">
+          <time datetime="2026-12-20">20 December 2026</time> · <span class="tag administrative">Administrative</span>
+        </p>
+        <p>Classes are suspended on December 20 due to a faculty meeting. Regular classes resume the next school day.</p>
+      </article>
+    </section>
+
+    <section id="deadlines">
+      <h2>Categories</h2>
+      <ul>
+        <li>Academic</li>
+        <li>Events</li>
+        <li>Administrative</li>
+      </ul>
+
+      <h2>Upcoming deadlines</h2>
+      <table>
+        <caption><strong>Deadlines this month</strong></caption>
+        <thead>
+          <tr><th scope="col">Activity</th><th scope="col">Date</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>YES-O tree planting registration</td><td>8 December</td></tr>
+          <tr><td>YES-O tree planting drive</td><td>10 December</td></tr>
+          <tr><td>Report card claiming</td><td>14 December</td></tr>
+          <tr><td>Class suspension (faculty meeting)</td><td>20 December</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="submit">
+      <h2>Post a notice</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="title"><strong>Title</strong></label><br>
+          <input type="text" id="title" name="title" required maxlength="100">
+        </p>
+        <p>
+          <label for="category"><strong>Category</strong></label><br>
+          <select id="category" name="category">
+            <option value="academic">Academic</option>
+            <option value="event">Event</option>
+            <option value="general">General</option>
+          </select>
+        </p>
+        <p>
+          <label for="date"><strong>Date</strong></label><br>
+          <input type="date" id="date" name="date">
+        </p>
+        <p>
+          <label for="message"><strong>Message</strong></label><br>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+        <p>
+          <label for="email"><strong>Your email</strong></label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <button type="submit"><strong>Post notice</strong></button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Bail National High School<br>"Your door to a successful future."</p>
+  </footer>
 </body>
 </html>

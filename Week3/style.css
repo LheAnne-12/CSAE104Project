@@ -1,12 +1,4 @@
-/*:root {
-  --brand: #1d4e89;
-  --brand-soft: #e0ecf8;
-  --surface: #ffffff;
-  --page: #f4f7fa;
-  --text: #1f2933;
-  --border: #d9e2ec;
-  --radius: 8px;
-}*/
+
 :root {
   --brand: #1f4fa3;
   --brand-soft: #e3ecf9;
@@ -30,12 +22,6 @@ body {
   color: var(--text);
 }
 
-/*header {
-  background: var(--brand);
-  color: white;
-  padding: 24px;
-}*/
-
 .card {
   margin: 0;
 }
@@ -46,8 +32,8 @@ body {
 }
 
 .menu {
- /*display: flex;
-  gap: 30px;*/
+ display: flex;
+  gap: 30px;
   background-color: white;
   padding: 12px 20px;
 }
@@ -70,13 +56,6 @@ main {
   padding: 0 16px;
 }
 
-/*.notice {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 16px;
-  margin-bottom: 16px;
-}*/
 header {
   background: var(--brand);
   color: white;
